@@ -1,4 +1,6 @@
-# Raymond Cao’s engineering portfolio
+# WebPortfolio
+
+My web portfolio showcases my Mechanical Engineering projects, publications, and résumé. — Raymond Cao
 
 The portfolio is a static site. Open `index.html` to preview it locally. The five navigation tabs correspond to the About, Projects, Publications, Resume, and Miscellaneous folders. Each has an editable `index.html`. Shared styles, interactions, and fonts live in `assets/`.
 
